@@ -4,15 +4,37 @@
   "version": "1.1.0",
   "description": "Automatically hide posts from Facebook pages/users that you don't want to see",
   "author": "Your Name",
-  "permissions": ["activeTab", "storage"],
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
   "content_scripts": [
     {
-      "matches": ["https://www.facebook.com/*"],
-      "js": ["index.js"]
+      "matches": [
+        "https://www.facebook.com/*"
+      ],
+      "js": [
+        "index.js"
+      ]
     },
     {
-      "matches": ["https://gemini.google.com/*"],
-      "js": ["gemini.js"]
+      "matches": [
+        "https://gemini.google.com/*"
+      ],
+      "js": [
+        "quick-delete.js",
+        "gemini.js"
+      ]
+    },
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "quick-delete.js",
+        "chatgpt.js"
+      ]
     }
   ],
   "action": {

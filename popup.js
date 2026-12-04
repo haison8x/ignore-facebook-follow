@@ -4,7 +4,8 @@ const DEFAULTS = {
     hideAds: true,
     showCopyHtml: false,
     debugLog: false,
-    geminiQuickDelete: true
+    geminiQuickDelete: true,
+    chatgptQuickDelete: true
 };
 
 const inputs = Object.keys(DEFAULTS).map(key => document.getElementById(key));
